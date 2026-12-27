@@ -1,0 +1,11 @@
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
+
+# Programların ürettiği dosyalar
+__pycache__/
+/vendor/
+
+# Görevlilerin yüklediği kapaklar depoya girmez, klasörün kendisi kalır
+/assets/kapaklar/yuklenen/*
+!/assets/kapaklar/yuklenen/.htaccess

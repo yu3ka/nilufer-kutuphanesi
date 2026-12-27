@@ -1,0 +1,5 @@
+# Görevlilerin yüklediği kapaklar burada durur. Yalnız resim dosyaları açılır.
+Require all denied
+<FilesMatch "\.(jpg|png|webp)$">
+    Require all granted
+</FilesMatch>

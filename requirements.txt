@@ -1,0 +1,2 @@
+# Python 3.7 ya da üstü gerekir.
+# pip ile kurulacak paket yoktur: datetime, json ve sys Python'un içinde gelir.

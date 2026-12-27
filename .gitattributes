@@ -1,0 +1,10 @@
+# Metin dosyaları her bilgisayarda aynı satır sonuyla (LF) açılır
+* text=auto eol=lf
+
+*.png binary
+*.webp binary
+*.woff2 binary
+
+# Dışarıdan alınan dosyalar olduğu gibi kalır ve GitHub'ın dil yüzdesine katılmaz
+assets/bootstrap.* -text linguist-vendored
+assets/yazi/* -text linguist-vendored
