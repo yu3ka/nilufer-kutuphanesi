@@ -2,6 +2,8 @@
 
 Mahalle kütüphanesi için ödünç verme, iade alma ve gecikme cezası takibi. Ders için hazırlanmış takım projesidir. Site PHP, PDO, MySQL ve Bootstrap 5 ile, tarih ve ceza hesabı Python ile yazılmıştır.
 
+**Canlı site:** [niluferkutuphanesi.asyaglryzz.com.tr](https://niluferkutuphanesi.asyaglryzz.com.tr)
+
 Kütüphanede 2.000 kitap ve 400 üye var. Ödünç kayıtları kâğıt kartlara yazıldığı için geciken kitaplar ancak raf sayımında ortaya çıkıyor. Bu program kartların yerini alır.
 
 ![Masa ekranı](docs/masa.png)
@@ -48,7 +50,7 @@ Sonra `http://localhost:8000` adresini açın. `<depo-adresi>` yerine **Code** d
 
 ### Giriş bilgisi
 
-Kullanıcı adı `ayse`, şifre `nilufer123`
+Kullanıcı adı `ayse`, şifre `nilufer123`. Bu şifre yalnız kendi bilgisayarınızda geçerlidir, canlı sitenin şifresi farklıdır.
 
 ### Bir sorun çıkarsa
 
